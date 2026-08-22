@@ -1,0 +1,15 @@
+*.env
+.env*
+!.env.example
+*secret*
+*credential*
+*token*
+*apikey*
+*.pem
+*.key
+MEMORY.md
+USER.md
+memory/
+.DS_Store
+*.log
+__pycache__/
